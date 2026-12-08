@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mega Ofertas – Links</title>
+<meta name="description" content="Mega Ofertas: grupo de promoções no WhatsApp, X, Instagram, TikTok e Facebook.">
+<meta property="og:title" content="Mega Ofertas">
+<meta property="og:description" content="As melhores promoções do dia, com cupom e link direto. Entre no grupo!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: encarte de supermercado, direto e animado.
+   IDEA: a página é uma etiqueta de preço pendurada; cada link é uma etiqueta menor.
+   PICTURE: selo-etiqueta grande "MEGA OFERTAS" com furo e cordão, no topo.
+   COLOUR and TYPE: vermelho de encarte domina, amarelo de preço como apoio, preto como tinta; Archivo Black + Archivo.
+   LAYOUT: uma coluna central de celular, selo, nome, frase, botões, rodapé. */
+:root{color-scheme:light dark;--bg:light-dark(#e3141b,#2a0507);--fundo2:light-dark(#c70f15,#1c0304);--amarelo:#ffd60a;--tinta:#151112;--papel:light-dark(#fffdf5,#fff8e1);--claro:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--claro);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;
+  background-image:radial-gradient(circle at 50% -10%,var(--fundo2) 0 38%,transparent 38.2%),repeating-linear-gradient(135deg,transparent 0 22px,rgba(0,0,0,.05) 22px 44px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pg{max-width:480px;margin:0 auto;padding:clamp(28px,7vw,56px) 18px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.selo{width:min(78vw,300px);height:auto;display:block;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35));animation:balanca 3.2s ease-in-out infinite;transform-origin:50% 4%}
+@keyframes balanca{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+h1{font:400 clamp(34px,9vw,46px)/1.05 "Archivo Black",Archivo,sans-serif;margin:18px 0 6px;letter-spacing:-.01em;text-wrap:balance}
+.frase{margin:0 0 26px;font-weight:600;font-size:17px;max-width:34ch;color:#ffe9e9}
+</style>
+<main class="pg">
+  <svg class="selo" viewBox="0 0 300 250" role="img" aria-label="Selo Mega Ofertas em forma de etiqueta de preço">
+    <defs><clipPath id="corte"><path d="M150 14 L282 78 V226 Q282 238 270 238 H30 Q18 238 18 226 V78 Z"/></clipPath></defs>
+    <path d="M150 0 C150 0 120 -6 110 14" fill="none" stroke="#151112" stroke-width="3"/>
+    <path d="M150 14 L282 78 V226 Q282 238 270 238 H30 Q18 238 18 226 V78 Z" fill="#ffd60a"/>
+    <g clip-path="url(#corte)"><path d="M18 170 H282 V238 H18Z" fill="#f2c200"/><path d="M18 78 L282 78" stroke="#151112" stroke-width="0"/></g>
+    <circle cx="150" cy="52" r="11" fill="#e3141b" stroke="#151112" stroke-width="4"/>
+    <text x="150" y="128" text-anchor="middle" font-family="Archivo Black, Archivo, sans-serif" font-size="50" fill="#151112">MEGA</text>
+    <rect x="44" y="142" width="212" height="54" rx="8" fill="#e3141b"/>
+    <text x="150" y="182" text-anchor="middle" font-family="Archivo Black, Archivo, sans-serif" font-size="34" fill="#fff">OFERTAS</text>
+    <text x="150" y="224" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="700" font-size="15" fill="#151112">PROMOÇÕES TODO DIA</text>
+  </svg>
+  <h1>Mega Ofertas</h1>
+  <p class="frase">As melhores promoções do dia, com cupom e link direto para a loja.</p>
+
+<style>
+.links{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:14px}
+.lk{position:relative;display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 18px 10px 14px;border-radius:14px;background:var(--papel);color:var(--tinta);text-decoration:none;font-weight:700;font-size:17px;text-align:start;
+  box-shadow:0 5px 0 rgba(0,0,0,.28);transition:transform .15s ease,box-shadow .15s ease}
+.lk::after{content:"";position:absolute;right:16px;width:10px;height:10px;border-top:3px solid currentColor;border-right:3px solid currentColor;transform:rotate(45deg);opacity:.55}
+.lk:hover{transform:translateY(-2px);box-shadow:0 7px 0 rgba(0,0,0,.28)}
+.lk:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+.lk:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.ic{flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:var(--tinta);color:#fff;font:400 20px/1 "Archivo Black",sans-serif}
+.ic svg{width:22px;height:22px}
+.txt{display:flex;flex-direction:column;line-height:1.2;padding-right:22px}
+.txt small{font-weight:500;font-size:13px;color:#5b5153}
+.destaque{background:var(--amarelo)}
+.destaque .ic{background:#e3141b}
+.selinho{position:absolute;top:-10px;right:14px;background:var(--tinta);color:var(--amarelo);font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
+</style>
+  <ul class="links" id="links"></ul>
+
+<style>
+.rod{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:14px;color:#ffe2e2}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.7);background:transparent;color:#fff;font:700 15px Archivo,sans-serif;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.12)}.btn:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
+.aviso{font-size:13px;color:#ffe2e2;min-height:1.2em}
+</style>
+  <div class="rod">
+    <button class="btn" id="copiar" type="button">Copiar link desta página</button>
+    <p class="aviso" id="aviso" aria-live="polite"></p>
+    <p style="margin:0">Mega Ofertas · links de afiliado: você paga o mesmo e ajuda o grupo</p>
+  </div>
+</main>
+
+<script>
+{
+  const icone = {
+    zap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg>',
+    nota:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.6 2.6 2.4 4.3 5 4.6"/></svg>',
+    insta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>'
+  };
+  const links = [
+    { t:'Grupo de ofertas no WhatsApp', s:'Entre e receba as promoções na hora', u:'https://chat.whatsapp.com/BjO38lNRSGBBbSh1YIpzRK', i:icone.zap, d:true },
+    { t:'X (Twitter)', s:'@Megaofertasgd', u:'https://x.com/Megaofertasgd', i:'𝕏' },
+    { t:'Instagram', s:'@meg_asofertas', u:'https://www.instagram.com/meg_asofertas/', i:icone.insta },
+    { t:'TikTok', s:'@megasofertasofc', u:'https://www.tiktok.com/@megasofertasofc', i:icone.nota },
+    { t:'Facebook', s:'Página Mega Ofertas', u:'https://www.facebook.com/profile.php?id=61597126389381', i:'f' }
+  ];
+  const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('links').innerHTML = links.map((l) =>
+    `<li><a class="lk${l.d ? ' destaque' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener">` +
+    (l.d ? '<span class="selinho">Mais rápido</span>' : '') +
+    `<span class="ic">${l.i.startsWith('<svg') ? l.i : esc(l.i)}</span>` +
+    `<span class="txt">${esc(l.t)}<small>${esc(l.s)}</small></span></a></li>`
+  ).join('');
+
+  const aviso = document.getElementById('aviso');
+  document.getElementById('copiar').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(location.href.split('#')[0]);
+      aviso.textContent = 'Link copiado! Cole na bio do Instagram, X ou Facebook.';
+    } catch (e) {
+      aviso.textContent = 'Não deu para copiar aqui. Copie o endereço da barra do navegador.';
+    }
+  });
+}
+</script>
+</body>
+</html>
