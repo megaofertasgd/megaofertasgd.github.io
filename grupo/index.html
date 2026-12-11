@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mega Ofertas – Entrando no grupo</title>
+<meta name="description" content="Grupo gratuito de ofertas e cupons do Mercado Livre no WhatsApp. Só admins postam e você sai quando quiser.">
+<meta property="og:title" content="Grupo Mega Ofertas no WhatsApp">
+<meta property="og:description" content="Ofertas e cupons do Mercado Livre todo dia, grátis.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+  background:#e3141b;color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  background-image:repeating-linear-gradient(135deg,transparent 0 22px,rgba(0,0,0,.05) 22px 44px)}
+.card{max-width:420px;width:100%;text-align:center}
+.selo{width:min(70vw,240px);height:auto;filter:drop-shadow(0 12px 16px rgba(0,0,0,.35))}
+h1{font-size:30px;line-height:1.1;margin:16px 0 6px;font-weight:900}
+.status{font-size:17px;font-weight:600;color:#ffe9e9;margin:0 0 22px;min-height:1.5em}
+.btn{display:block;padding:18px;border-radius:14px;background:#ffd60a;color:#151112;font-weight:900;font-size:19px;text-decoration:none;box-shadow:0 5px 0 rgba(0,0,0,.28)}
+ul{list-style:none;padding:0;margin:20px 0 0;font-weight:600;color:#fff}
+li{margin:4px 0}
+small{display:block;margin-top:18px;color:#ffe2e2;font-size:13px}
+</style>
+</head>
+<body>
+<main class="card">
+  <svg class="selo" viewBox="0 0 300 250" role="img" aria-label="Selo Mega Ofertas">
+    <path d="M150 14 L282 78 V226 Q282 238 270 238 H30 Q18 238 18 226 V78 Z" fill="#ffd60a"/>
+    <circle cx="150" cy="52" r="11" fill="#e3141b" stroke="#151112" stroke-width="4"/>
+    <text x="150" y="128" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="50" fill="#151112">MEGA</text>
+    <rect x="44" y="142" width="212" height="54" rx="8" fill="#e3141b"/>
+    <text x="150" y="182" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="34" fill="#fff">OFERTAS</text>
+    <text x="150" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#151112">PROMOÇÕES TODO DIA</text>
+  </svg>
+  <h1>Grupo Mega Ofertas</h1>
+  <p class="status" id="status">Abrindo o grupo no WhatsApp…</p>
+  <a class="btn" href="https://chat.whatsapp.com/BjO38lNRSGBBbSh1YIpzRK">Entrar no grupo grátis</a>
+  <ul>
+    <li>✅ Grátis</li>
+    <li>✅ Só admins postam</li>
+    <li>✅ Sai quando quiser</li>
+  </ul>
+  <small>Ofertas e cupons do Mercado Livre todo dia, direto no seu WhatsApp.</small>
+</main>
+<script>
+(function(){
+  var CODIGO = "BjO38lNRSGBBbSh1YIpzRK";
+  var web = "https://chat.whatsapp.com/" + CODIGO;
+  var app = "whatsapp://chat?code=" + CODIGO;
+  var celular = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  setTimeout(function(){
+    if (celular) { window.location.href = app; setTimeout(function(){ window.location.href = web; }, 1500); }
+    else { window.location.href = web; }
+  }, 600);
+  setTimeout(function(){
+    document.getElementById("status").textContent = "Não abriu? Toque no botão amarelo 👇";
+  }, 3500);
+})();
+</script>
+</body>
+</html>
